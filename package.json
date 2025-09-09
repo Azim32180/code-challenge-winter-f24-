@@ -1,0 +1,17 @@
+{
+  "name": "winter-cc",
+  "version": "1.0.0",
+  "main": "checkStringAlternating.js",
+  "scripts": {
+    "test": "jest",
+    "test:w": "jest --watchAll"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "jest": "^29.7.0"
+  },
+  "type": "commonjs"
+}
