@@ -1,5 +1,5 @@
-const solution = (numbers) => {}
+const solution = (numbers) => {};
 
 module.exports = {
-  solution
+  solution,
 };
